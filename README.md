@@ -5,6 +5,8 @@
 **Project:** Umusare Designated Driver Service
 **Course:** Web Technology and Internet
 
+**DESCRIPTION**
+
 Umusare sends a professional driver to take a customer home in the customer's own car after a night out in Kigali. This repository holds the backend, built with Spring Boot, Spring Data JPA and PostgreSQL.
 
 ## Requirements
